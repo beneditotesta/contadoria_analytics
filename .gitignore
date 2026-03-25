@@ -1,0 +1,16 @@
+# ambiente virtual
+.venv/
+
+# python
+__pycache__/
+.ipynb_checkpoints/
+
+# dados
+data/raw/*
+data/processed/*
+data/output/*
+
+# manter estrutura das pastas
+!data/raw/.keep
+!data/processed/.keep
+!data/output/.keep
